@@ -89,4 +89,4 @@ The labs assume the repo lives at `~/shikumi-docker-labs`. To get updates later:
 
 © 2026 Vinay Bhandari and Shikumi Labs. All rights reserved.
 
-This is not open-source software. See [LICENSE](LICENSE). The repository is public so learners can clone it; no rights to reuse or redistribute are granted.
+This is not open-source software. See [LICENSE](LICENSE). The repository is public; anyone may clone it and use the labs for learning, free of charge. No rights to reuse, redistribute, or use commercially are granted.
